@@ -1,0 +1,60 @@
+category_id,categories,windows_support_pecentage,mac_support_pecentage,linux_support_pecentage
+1,"Для нескольких игроков, Multi-player, Multijugador, Çok Oyunculu, Multijogador",100,25.91743119266055,14.621559633027523
+2,"Tek Oyunculu, Um jogador, Single-player, Для одного игрока, Un jugador, Solo",99.98508575689785,20.86502609992543,14.466815809097689
+8,Valve Anti-Cheat enabled,100,37.5,37.5
+9,"Cooperativos, Eşli, Co-op, Cooperativo",100,29.243542435424352,14.852398523985238
+10,Game demo,100,18.06775407779172,15.558343789209536
+13,"İşitme engelliler için altyazı desteği, Captions available",100,30.107526881720432,27.956989247311824
+14,Commentary available,100,32.142857142857146,28.57142857142857
+15,"Stats, Estadísticas",100,31.901840490797547,29.754601226993866
+16,Includes Source SDK,100,20,60
+17,"Includes level editor, Inclui editor de níveis, С редактором уровней, Éditeur de niveau inclus",100,44.39252336448598,27.102803738317753
+18,"Compat. contrôleurs partielle, Compat. parcial com controle, Partial Controller Support, Частичная поддержка контроллеров, Compat. parcial con control",100,29.35185185185185,14.814814814814813
+20,MMO,100,26.72413793103448,16.379310344827587
+21,"Contenido descargable, Contenu téléchargeable, Downloadable Content, Conteúdo adicional, Доп. контент, İndirilebilir İçerik",100,33.426339285714285,16.852678571428573
+22,"Logros de Steam, Conquistas Steam, Steam Başarımları, Достижения Steam, Steam Achievements, Succès Steam",100,24.976258309591643,18.48686293130738
+23,"Nuvem Steam, Steam Cloud",100,27.927461139896376,21.502590673575128
+24,"Shared/Split Screen, Pantalla dividida/compartida",100,36.868686868686865,21.38047138047138
+25,Steam Leaderboards,100,29.141104294478527,19.478527607361965
+27,"Multijugador multiplataforma, Cross-Platform Multiplayer, Çapraz Platform Çok Oyunculu, Multijogador multiplataforma",100,61.32075471698113,26.88679245283019
+28,"Compat. total con mando, Tam kontrolcü desteği, Full controller support, Полная поддержка контроллеров, Compat. total com controle",100,21.40368342458935,18.31757093081135
+29,"Steam Trading Cards, Cromos de Steam, Tarjetas de Steam, Cartes à échanger Steam, Steam Koleksiyon Kartları, Cartas Colecionáveis Steam",100,40.507859733978236,29.14147521160822
+30,"Steam Workshop, Oficina Steam, Steam Atölyesi",100,49.280575539568346,34.172661870503596
+31,"Compatível com RV, Prise en charge VR, VR Support",100,45,30
+32,Steam Turn Notifications,100,54.54545454545454,36.36363636363637
+33,Native Steam Controller Support,100,28.08988764044944,28.08988764044944
+35,"Compras em aplicativo, In-App Purchases",100,27.027027027027028,7.4324324324324325
+36,"Online PvP, JcJ en línea",100,19.06005221932115,12.793733681462141
+37,"Shared/Split Screen PvP, JcJ en pantalla dividida/compartida, Игрок против игрока (общий/разделённый экран)",100,22.88135593220339,19.774011299435028
+38,"Cooperativo on-line, Cooperativo en línea, Çevrimiçi Eşli, Cooperativos en línea, Online Co-op",100,24.965132496513252,13.389121338912133
+39,"Shared/Split Screen Co-op, Cooperativos en pantalla dividida/compartida",100,34,20.57142857142857
+40,SteamVR Collectibles,100,0,0
+41,"Remote Play on Phone, Remote Play para móviles, Remote Play на телефоне",100,45.76271186440678,42.3728813559322
+42,"Remote Play para tabletas, Remote Play on Tablet, Remote Play no tablet, Remote Play на планшете",100,45.45454545454545,38.961038961038966
+43,"Remote Play на телевизоре, Remote Play on TV, Remote Play na TV, Televizyonda Remote Play, Remote Play para TV",100,35.03649635036496,34.306569343065696
+44,Remote Play Together,100,23.370786516853933,20.44943820224719
+47,LAN PvP,100,26.136363636363637,21.59090909090909
+48,LAN Co-op,100,49.65986394557823,24.489795918367346
+49,"Игрок против игрока, PvP, JcJ",100,18.735891647855528,13.092550790067719
+50,Additional High-Quality Audio,100,96.05263157894737,94.73684210526315
+51,Steam Workshop,100,0,0
+52,Tracked Controller Support,100,2.5,2.9166666666666665
+53,VR Supported,100,8.823529411764707,10.294117647058822
+54,VR Only,100,0,0.4273504273504274
+61,HDR available,100,14.814814814814813,22.22222222222222
+62,"Aile Paylaşımı, Préstamo familiar, Family Sharing, Compartilhamento em família, Семейный доступ, Partage familial",99.98084658111472,20.934686841601227,14.135223137330014
+63,Steam Timeline,100,57.14285714285714,42.857142857142854
+64,Adjustable Text Size,100,17.073170731707318,21.951219512195124
+65,Subtitle Options,100,15.555555555555555,15.555555555555555
+66,Color Alternatives,100,29.230769230769234,30.76923076923077
+67,Camera Comfort,100,15.625,21.875
+68,Custom Volume Controls,100,17.525773195876287,18.900343642611684
+69,Stereo Sound,100,15.789473684210526,16.842105263157894
+70,Surround Sound,100,16.3265306122449,10.204081632653061
+71,Narrated Game Menus,100,50,50
+74,Playable without Timed Input,100,15.96958174904943,16.730038022813687
+75,Keyboard Only Option,100,25.555555555555554,27.77777777777778
+76,Mouse Only Option,100,26.400000000000002,21.6
+77,Touch Only Option,100,32.142857142857146,25
+78,Adjustable Difficulty,100,17.346938775510203,18.367346938775512
+79,Save Anytime,100,21.568627450980394,19.607843137254903
